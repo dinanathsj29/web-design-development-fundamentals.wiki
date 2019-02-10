@@ -4,8 +4,8 @@ We use the Internet for Banking, Shopping, Ticket Bookings, Music/Entertainment,
 
 Topics include
 ---------------------
-  1. [Introduction](https://github.com/dinanathsj29/web-design-development-fundametals/wiki/1.-Introduction) 
-  2. [Introduction to Web World](https://github.com/dinanathsj29/web-design-development-fundametals/wiki/2.-Introduction-to-Web-World)
-  3. [Introduction to Front-End Technology](https://github.com/dinanathsj29/web-design-development-fundametals/wiki/3.-Introduction-to-Front-End-Technology)
-  4. [Introduction to Back-End Technology](https://github.com/dinanathsj29/web-design-development-fundametals/wiki/4.-Introduction-to-Back-End-Technology)
-  5. [Other Supporting Technology](https://github.com/dinanathsj29/web-design-development-fundametals/wiki/5.-Other-Supporting-Technology)
+1. [Introduction](https://github.com/dinanathsj29/web-design-development-fundametals/wiki/1.-Introduction) 
+2. [Introduction to Web World](https://github.com/dinanathsj29/web-design-development-fundametals/wiki/2.-Introduction-to-Web-World)
+3. [Introduction to Front-End Technology](https://github.com/dinanathsj29/web-design-development-fundametals/wiki/3.-Introduction-to-Front-End-Technology)
+4. [Introduction to Back-End Technology](https://github.com/dinanathsj29/web-design-development-fundametals/wiki/4.-Introduction-to-Back-End-Technology)
+5. [Other Supporting Technology](https://github.com/dinanathsj29/web-design-development-fundametals/wiki/5.-Other-Supporting-Technology)
